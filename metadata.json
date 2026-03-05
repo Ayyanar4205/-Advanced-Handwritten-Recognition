@@ -1,0 +1,7 @@
+{
+  "name": "Intelligent OCR System",
+  "description": "Advanced handwritten character recognition and OCR system using Gemini AI for images, PDFs, camera, and drawings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
